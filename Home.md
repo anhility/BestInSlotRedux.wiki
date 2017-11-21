@@ -1,2 +1,2 @@
-Welcome to the BestInSlotRedux wiki!
+Welcome to the BestInSlotRedux wiki!<\br>
 Info will be added soon(tm).
